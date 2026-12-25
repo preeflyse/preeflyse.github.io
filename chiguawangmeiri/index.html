@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜网每日大赛R星_每日大赛R星爆料合集_吃瓜网R星热点追踪</title>
+<meta name="description" content="吃瓜网每日大赛R星专题，汇总R星系列每日大赛的参赛作品、热门瓜田事件与实时榜单，每日更新爆料线索，理性围观，快速掌握R星每日大赛热点动态。">
+<meta name="keywords" content="吃瓜网每日大赛R星,每日大赛R星,吃瓜网R星,R星每日大赛">
+<meta name="author" content="吃瓜网每日大赛R星">
+<meta property="og:title" content="吃瓜网每日大赛R星">
+<meta property="og:description" content="吃瓜网每日大赛R星专题：参赛作品、热门事件与实时榜单每日更新。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="./index.html">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-2:#6b4df6;
+  --accent:#ff6a3d;
+  --ink:#141b2d;
+  --ink-2:#3d4661;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --soft:#eef1fb;
+  --radius:16px;
+  --shadow:0 10px 34px rgba(31,50,120,.10);
+  --shadow-h:0 16px 44px rgba(31,50,120,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:none}
+:focus-visible{outline:3px solid rgba(47,91,234,.45);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(255,106,61,.22)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(95deg,#1b2a63,#2f5bea 55%,#6b4df6);
+  color:#fff;font-size:.82rem;letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;padding:.5rem 0}
+.topbar span{opacity:.92}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1rem + .7vw,1.4rem);font-weight:800;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(47,91,234,.12);
+}
+nav.menu ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.menu a{
+  display:block;padding:.42rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.9rem;font-weight:600;transition:background .25s,color .25s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none}
+nav.menu a.active{background:rgba(47,91,234,.12);color:var(--brand)}
+.toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;cursor:pointer;color:var(--ink);font-size:1.1rem;line-height:1;
+}
+.toggle:hover{background:var(--soft)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eaf0ff,#f7f4ff 60%,#fff)}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(107,77,246,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.78rem;font-weight:700;padding:.3rem .7rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(47,91,234,.10);
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.2rem + 2.4vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(107,77,246,.18) 0)}
+.hero p.lead{color:var(--ink-2);margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;cursor:pointer;
+  border:1px solid transparent;border-radius:12px;padding:.68rem 1.2rem;font-weight:700;font-size:.92rem;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(47,91,234,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(47,91,234,.42);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--soft);text-decoration:none}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+.hero-media figcaption{font-size:.78rem;color:var(--ink-2);padding:.6rem .9rem;background:#fff}
+
+/* 统计条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0 2.4rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;box-shadow:0 6px 20px rgba(31,50,120,.05);
+}
+.stat b{display:block;font-size:clamp(1.15rem,1rem + 1vw,1.7rem);color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+/* 通用 section */
+section.block{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.3rem,1.1rem + 1.2vw,1.95rem);margin:.5rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{
+  font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+}
+
+/* 榜单卡片 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .95rem;font-size:.85rem;font-weight:600;font-family:inherit;
+  transition:all .22s;
+}
+.chip:hover{background:var(--soft);color:var(--brand)}
+.chip.on{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(47,91,234,.28)}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.42rem .7rem;flex:1 1 220px;min-width:200px;
+}
+.search input{
+  border:none;outline:none;flex:1;font-family:inherit;font-size:.9rem;color:var(--ink);background:transparent;
+}
+.search input::placeholder{color:#98a1bd}
+.hint{font-size:.82rem;color:var(--ink-2);margin:0 0 1rem}
+.hint b{color:var(--brand)}
+
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(31,50,120,.05);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:rgba(47,91,234,.35)}
+.card figure{margin:0;overflow:hidden;position:relative}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.rank{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,27,45,.82);color:#fff;
+  font-size:.74rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.88rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.76rem;color:#7b839c}
+.tag{background:var(--soft);color:var(--brand);border-radius:6px;padding:.12rem .5rem;font-weight:700;font-size:.74rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.mini{
+  cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.34rem .66rem;font-size:.8rem;font-weight:600;color:var(--ink-2);font-family:inherit;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand);background:var(--soft)}
+.mini.liked{background:rgba(255,106,61,.12);border-color:rgba(255,106,61,.5);color:#d8481c}
+.mini.saved{background:rgba(47,91,234,.12);border-color:rgba(47,91,234,.5);color:var(--brand)}
+
+/* 新闻列表 */
+.news-list{display:grid;gap:1rem}
+.news{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  display:grid;grid-template-columns:180px 1fr;gap:0;overflow:hidden;
+  transition:box-shadow .28s,transform .28s;
+}
+.news:hover{box-shadow:var(--shadow-h);transform:translateY(-3px)}
+.news img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.news-text{padding:1rem 1.2rem}
+.news-text h3{margin:.25rem 0 .4rem;font-size:1.02rem}
+.news-text p{margin:0;color:var(--ink-2);font-size:.88rem}
+.news .date{font-size:.76rem;color:#7b839c;letter-spacing:.03em}
+
+/* 攻略两列 */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:0 6px 20px rgba(31,50,120,.05);
+}
+.panel h3{margin:.2rem 0 .7rem;font-size:1.12rem}
+.panel p{color:var(--ink-2);font-size:.92rem;margin:0 0 .8rem}
+.panel ol,.panel ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.92rem}
+.panel li{margin-bottom:.45rem}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+details.q{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+details.q[open]{border-color:rgba(47,91,234,.4);box-shadow:0 8px 22px rgba(31,50,120,.08)}
+details.q summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-size:.96rem;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem}
+details.q[open] summary::after{content:"−"}
+details.q p{margin:.7rem 0 0;color:var(--ink-2);font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#1b2a63,#2f5bea 60%,#6b4df6);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;gap:1rem;grid-template-columns:1.3fr .7fr;align-items:center;
+}
+.cta h2{margin:0;font-size:clamp(1.25rem,1.1rem + 1vw,1.8rem);line-height:1.4}
+.cta p{margin:.4rem 0 0;opacity:.9;font-size:.92rem}
+.cta .btn-ghost{background:#fff;border-color:#fff}
+.cta .btn-ghost:hover{background:#eef1fb}
+
+/* 成长条 */
+.footer{background:#101733;color:#c3cbe6;margin-top:2rem;padding:2.4rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.footer h4{color:#fff;margin:0 0 .6rem;font-size:.95rem;letter-spacing:.04em}
+.footer a{color:#c3cbe6}
+.footer a:hover{color:#fff}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.8rem;color:#8f9ab9;
+}
+
+/* 回到顶部 + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(47,91,234,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;transform:translateY(8px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:90;
+  background:rgba(20,27,45,.94);color:#fff;padding:.62rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:inline-flex;align-items:center;justify-content:center}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(31,50,120,.12);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.menu.open{max-height:520px}
+  nav.menu ul{flex-direction:column;padding:.5rem .9rem .9rem;gap:.15rem}
+  nav.menu a{padding:.62rem .7rem;border-radius:10px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:1fr}
+  .news img{height:170px}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>吃瓜网每日大赛R星 · 每日 09:00 更新榜单</span>
+    <span>当前更新：2026-12-24</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><i class="dot" aria-hidden="true"></i>吃瓜网每日大赛R星</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu" aria-label="展开导航菜单">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#ranking">每日榜单</a></li>
+        <li><a href="#news">热点速递</a></li>
+        <li><a href="#guide">围观指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">● R星赛区 · 实时追踪</span>
+        <h1>吃瓜网每日大赛R星，把每天的<em>热门瓜田</em>讲清楚</h1>
+        <p class="lead">这里整理R星系列每日大赛的参赛动态、赏金变化与社区热议，每一条线索都标注来源渠道与时间，帮你用最短的时间看懂一场大赛的来龙去脉。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看今日榜单</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=70" alt="吃瓜网每日大赛R星赛区榜单直播画面与玩家围观现场" loading="eager" width="1000" height="750">
+        <figcaption>R星赛区每日大赛榜单现场：选手整点打卡，社区同步围观。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap stats" aria-label="R星每日大赛核心数据">
+      <div class="stat"><b>128</b><span>本期参赛线索</span></div>
+      <div class="stat"><b>24</b><span>热门瓜田条目</span></div>
+      <div class="stat"><b>9:00</b><span>每日榜单更新时间</span></div>
+      <div class="stat"><b>96.4%</b><span>线索核实完成率</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="ranking">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Daily Ranking</span>
+        <h2>R星每日大赛榜单：今日值得围观的参赛线索</h2>
+        <p>榜单按社区讨论热度、线索完整度与赏金权重综合排序。用标签筛选想看的类型，也可以直接搜索选手昵称或事件关键词。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip on" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="赏金任务" type="button">赏金任务</button>
+        <button class="chip" data-tag="竞速挑战" type="button">竞速挑战</button>
+        <button class="chip" data-tag="赛事复盘" type="button">赛事复盘</button>
+        <button class="chip" data-tag="社区热帖" type="button">社区热帖</button>
+        <label class="search" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索选手、事件或R星关键词…" autocomplete="off">
+        </label>
+      </div>
+      <p class="hint" id="hint">当前展示 <b id="countNum">6</b> 条 R星每日大赛线索</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="赏金任务">
+          <figure>
+            <span class="rank">NO.01</span>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="R星每日大赛赏金任务选手在城市街区完成限时打卡" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>深夜赏金线：六小时连打三城的R星硬核选手</h3>
+            <p>一位昵称为“北纬七号”的选手在赏金任务中连续完成三座城市的限时打卡，路线规划被社区截图反复研究，成为本期讨论度最高的参赛记录。</p>
+            <div class="meta"><span class="tag">赏金任务</span><span>热度 9.8</span><span>12-24 09:00</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞这条线索">👍 <span class="num">128</span></button>
+              <button class="mini save" type="button" aria-label="收藏这条线索">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="竞速挑战">
+          <figure>
+            <span class="rank">NO.02</span>
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70" alt="R星每日大赛竞速挑战中玩家驾驶车辆穿过山地弯道" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>山地竞速挑战：单圈成绩被刷新到 2 分 47 秒</h3>
+            <p>山地赛道的单圈纪录在本期被改写，选手依靠贴近内侧的入弯线路省下半秒，赛道攻略帖在吃瓜网R星讨论区持续发酵。</p>
+            <div class="meta"><span class="tag">竞速挑战</span><span>热度 9.4</span><span>12-24 09:00</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞这条线索">👍 <span class="num">96</span></button>
+              <button class="mini save" type="button" aria-label="收藏这条线索">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="赛事复盘">
+          <figure>
+            <span class="rank">NO.03</span>
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="R星每日大赛赛事复盘现场，选手与观众一同查看比赛回放" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>复盘视角：为什么这局R星每日大赛出现了两次反转</h3>
+            <p>前半程领跑者保守处理任务顺序，被后段选手抓住空档反超。复盘帖逐帧拆解了关键三十秒的决策差异，被整理成本期必看内容。</p>
+            <div class="meta"><span class="tag">赛事复盘</span><span>热度 9.1</span><span>12-23 21:30</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞这条线索">👍 <span class="num">74</span></button>
+              <button class="mini save" type="button" aria-label="收藏这条线索">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社区热帖">
+          <figure>
+            <span class="rank">NO.04</span>
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=70" alt="吃瓜网R星社区热帖讨论串与玩家留言截图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>社区热帖：一份被转了两万次的R星参赛时间表</h3>
+            <p>有玩家把每日大赛的报名、整点打卡与结算节点整理成一张时间表，配文只有一句话，却在吃瓜网R星板块长时间占据首页。</p>
+            <div class="meta"><span class="tag">社区热帖</span><span>热度 8.7</span><span>12-23 18:10</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞这条线索">👍 <span class="num">63</span></button>
+              <button class="mini save" type="button" aria-label="收藏这条线索">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="赏金任务">
+          <figure>
+            <span class="rank">NO.05</span>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="R星每日大赛赏金任务中玩家查看任务面板与地图标记" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>赏金效率榜更新：平均完成时长压缩到 42 分钟</h3>
+            <p>本期赏金任务的整体效率显著提升，选手们更倾向于先清理近点再转场。效率榜的前五名差距不足一分钟，竞争相当胶着。</p>
+            <div class="meta"><span class="tag">赏金任务</span><span>热度 8.5</span><span>12-23 15:00</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞这条线索">👍 <span class="num">58</span></button>
+              <button class="mini save" type="button" aria-label="收藏这条线索">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="竞速挑战">
+          <figure>
+            <span class="rank">NO.06</span>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="R星每日大赛竞速赛道上选手专注操作的方向盘特写" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>夜赛灯光挑战：新手也能稳住的三个入弯节奏</h3>
+            <p>夜间赛道的视线受限让不少人失误，而一套被社区反复验证的刹车点节奏，让新参赛者也能把完赛率保持在八成以上。</p>
+            <div class="meta"><span class="tag">竞速挑战</span><span>热度 8.2</span><span>12-22 22:20</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="点赞这条线索">👍 <span class="num">47</span></button>
+              <button class="mini save" type="button" aria-label="收藏这条线索">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hint" id="emptyTip" hidden>没有找到匹配的线索，换一个关键词试试，或点击“全部”查看完整榜单。</p>
+    </div>
+  </section>
+
+  <section class="block" id="news" style="background:linear-gradient(180deg,#fff,#f7f9ff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Hot Feed</span>
+        <h2>吃瓜网R星热点速递：本期新变化与新信号</h2>
+        <p>除了榜单本身，规则细节、赛程节点和社区风向的变化同样值得留意，以下内容按时间由近到远排列。</p>
+      </div>
+      <div class="news-list">
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=600&q=70" alt="R星每日大赛赛程公告与报名入口页面" loading="lazy" width="600" height="400">
+          <div class="news-text">
+            <span class="date">2026-12-24</span>
+            <h3>赛程节点微调：结算时段提前半小时</h3>
+            <p>本期R星每日大赛的结算环节提前至 20:30 开始，参赛者需要在此之前完成成绩提交。社区提醒各位关注榜单更新节奏，避免错过提交窗口。</p>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1511512578017-8d4b2d6e7f19?auto=format&fit=crop&w=600&q=70" alt="玩家在R星每日大赛聊天频道交流参赛心得" loading="lazy" width="600" height="400">
+          <div class="news-text">
+            <span class="date">2026-12-23</span>
+            <h3>讨论区新增“线索来源”标注，可信度一目了然</h3>
+            <p>吃瓜网每日大赛R星板块为每条帖子增加了来源标注，区分官方赛程、选手自述与第三方转述三类，围观者可以更快判断信息可靠程度。</p>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1605899435973-ca2d1a8861cf?auto=format&fit=crop&w=600&q=70" alt="R星每日大赛新人参赛者在屏幕前准备比赛" loading="lazy" width="600" height="400">
+          <div class="news-text">
+            <span class="date">2026-12-22</span>
+            <h3>新人通道开启：首次参赛可申请陪练指导</h3>
+            <p>为了让更多玩家参与进来，本期新增了新手陪练名额，由经验丰富的选手带教基础路线与任务顺序，报名后可在社区内匹配指导者。</p>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=600&q=70" alt="R星每日大赛榜单数据统计图表展示" loading="lazy" width="600" height="400">
+          <div class="news-text">
+            <span class="date">2026-12-21</span>
+            <h3>数据观察：赏金类线索的热度连续三周攀升</h3>
+            <p>从近三周的热度走势看，赏金任务类线索的讨论量稳步上行，竞速挑战则更适合在周末形成高峰。榜单排序也据此对权重做了小幅调整。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>围观指南：怎么高效看懂一场R星每日大赛</h2>
+        <p>围观并不需要从头跟到尾，掌握几个关键节点，就能在几分钟内抓住重点，也能避免被未经核实的消息带偏。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>三步理解榜单</h3>
+          <ol>
+            <li><strong>先看时间戳</strong>：同一条线索在不同时段的热度差异很大，优先关注最近六小时内的更新。</li>
+            <li><strong>再看来源标注</strong>：官方赛程、选手自述与第三方转述的宣传口径不同，交叉比对更稳妥。</li>
+            <li><strong>最后看验证情况</strong>：带有回放截图或成绩记录的内容，通常比纯文字描述更具参考价值。</li>
+          </ol>
+          <p>如果只想快速了解趋势，直接查看榜单前五即可；若想深入参与讨论，建议先读完复盘帖再发言。</p>
+        </div>
+        <div class="panel">
+          <h3>参赛与围观建议</h3>
+          <ul>
+            <li>报名前确认当期的结算时段，提前留出成绩提交的余量。</li>
+            <li>竞速类项目尽量在稳定网络环境下进行，减少非技术性失误。</li>
+            <li>赏金任务优先处理距离近、耗时短的目标，再安排转场路线。</li>
+            <li>围观时保持理性，不传播未经核实的选手个人信息与聊天截图。</li>
+          </ul>
+          <p>吃瓜网每日大赛R星板块会持续更新规则要点与常见问题，方便新老玩家快速查阅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于每日大赛R星的常见疑问</h2>
+        <p>以下问题来自社区高频提问，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>每日大赛R星的榜单多久更新一次？</summary>
+          <p>榜单每天上午 09:00 完成一次整体更新，赛中阶段若出现新的高热度线索，会在当天下午追加一次小幅调整，调整内容会标注具体时间。</p>
+        </details>
+        <details class="q">
+          <summary>榜单里的热度数据是怎么算出来的？</summary>
+          <p>综合该线索的讨论量、转发量、回放查看量与验证完整度加权得出。带有截图或成绩记录的线索会获得更高的完整度权重，避免单纯靠标题吸引关注。</p>
+        </details>
+        <details class="q">
+          <summary>第一次参加R星每日大赛，需要准备什么？</summary>
+          <p>建议提前确认当期结算时段、熟悉基础任务路线并测试网络环境。新手通道可申请陪练指导，由有经验的选手带一遍完整流程。</p>
+        </details>
+        <details class="q">
+          <summary>看到不实线索该怎么反馈？</summary>
+          <p>可以在对应条目的操作区标记为存疑，系统会将其转入复核队列。核实后可修正或下架，复核记录也会保留在条目详情中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把R星每日大赛的重点，留给每天九点的你</h2>
+          <p>收藏本页，就能在榜单更新时第一时间看到当日的参赛线索、热点事件与复盘要点。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+          <a class="btn btn-primary" href="#ranking">回到榜单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>吃瓜网每日大赛R星</h4>
+        <p>专注整理R星系列每日大赛的参赛线索、热点事件与复盘内容，用可核对的信息帮助玩家理性围观。所有内容均标注更新时间，便于追溯。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#ranking">R星每日大赛榜单</a></li>
+          <li><a href="#news">热点速递</a></li>
+          <li><a href="#guide">围观指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关信息</h4>
+        <ul>
+          <li>榜单更新时间：每日 09:00</li>
+          <li>最近数据日期：2026-12-24</li>
+          <li>线索来源标注：官方 / 自述 / 转述</li>
+          <li>反馈通道：条目操作区标记存疑</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 吃瓜网每日大赛R星 · 内容仅供围观参考</span>
+      <span>关键词：吃瓜网每日大赛R星 / 每日大赛R星 / 吃瓜网R星</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "吃瓜网每日大赛R星",
+      "url": "./index.html",
+      "inLanguage": "zh-CN",
+      "description": "吃瓜网每日大赛R星专题，汇总R星系列每日大赛的参赛作品、热门事件与实时榜单。"
+    },
+    {
+      "@type": "Organization",
+      "name": "吃瓜网每日大赛R星",
+      "url": "./index.html",
+      "description": "整理R星每日大赛参赛线索、赛程节点与社区复盘的专题站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "每日大赛R星的榜单多久更新一次？",
+          "acceptedAnswer": {"@type": "Answer", "text": "榜单每天上午09:00完成一次整体更新，赛中阶段出现新的高热度线索时会追加小幅调整。"}
+        },
+        {
+          "@type": "Question",
+          "name": "榜单里的热度数据是怎么算出来的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "综合讨论量、转发量、回放查看量与验证完整度加权得出，带有截图或成绩记录的线索权重更高。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 通知条 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var countNum = document.getElementById('countNum');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var key = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var keyOk = !key || text.indexOf(key) !== -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    countNum.textContent = shown;
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? n + 1 : n - 1;
+      if(liked) showToast('已点赞，热度 +1');
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      if(on) showToast('已加入收藏，稍后可在榜单继续查看');
+    });
+  });
+
+  /* 分享 / 复制 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'吃瓜网每日大赛R星', text:'R星每日大赛榜单与热点速递', url:window.location.href})
+        .catch(function(){ copyLink(); });
+    }else{
+      copyLink();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','ranking','news','guide','faq'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.menu a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
