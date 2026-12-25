@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天麻传媒影业视频在线观看_影视作品高清播放平台_天麻影视在线看片</title>
+<meta name="description" content="天麻传媒影业视频在线观看，汇聚天麻影视在线看片与天麻传媒影业视频高清播放资源，涵盖剧情长片、纪录片与短片放映信息，支持在线观看与影片检索。">
+<meta name="keywords" content="天麻传媒影业视频在线观看,天麻影视在线看片,天麻传媒影业视频,高清播放,影视在线观看">
+<meta name="theme-color" content="#16324f">
+<meta property="og:title" content="天麻传媒影业视频在线观看_影视作品高清播放平台">
+<meta property="og:description" content="天麻传媒影业视频在线观看专区，聚合剧情长片、纪录片与短片的高清播放与放映资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#16324f;
+  --brand-2:#2b6b8f;
+  --accent:#c96b3a;
+  --accent-soft:#f3e0d4;
+  --ink:#12202b;
+  --ink-2:#3a4a56;
+  --line:#d8e2e8;
+  --bg:#f4f7f9;
+  --bg-2:#e8eff3;
+  --card:#ffffff;
+  --ok:#2f7d5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,32,43,.08);
+  --shadow-hi:0 14px 40px rgba(18,32,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px;font-size:1.15rem;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .8rem;color:var(--brand);font-weight:600;
+}
+.nav{display:flex;gap:.2rem;align-items:center;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.search-box input{
+  width:clamp(140px,18vw,220px);padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(43,107,143,.14)}
+.search-box button{
+  border:none;background:var(--accent);color:#fff;border-radius:999px;padding:.45rem .9rem;font-size:.88rem;font-weight:600;
+  transition:transform .18s,filter .18s;
+}
+.search-box button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#16324f 0%,#1f4a68 55%,#2b6b8f 100%);color:#fff}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(201,107,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero p.lead{margin:0 0 1.4rem;color:#dce9f2;font-size:clamp(.95rem,1.4vw,1.05rem)}
+.tagline{display:inline-block;font-size:.8rem;letter-spacing:2px;padding:.28rem .7rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;margin-bottom:1rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,107,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,107,58,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.15)}
+.hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;max-width:460px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem}
+.stat b{display:block;font-size:1.2rem;line-height:1.2}
+.stat span{font-size:.76rem;color:#cfe0ea}
+/* sections */
+section{padding:clamp(2.2rem,4.4vw,3.6rem) 0}
+.section-title{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand);letter-spacing:.5px}
+.section-sub{color:var(--ink-2);margin:0 0 1.6rem;max-width:64ch}
+.alt{background:var(--bg-2)}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hi);border-color:var(--brand-2)}
+.card-media{position:relative;overflow:hidden;background:var(--bg-2)}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,32,43,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .55rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.03rem;line-height:1.45;color:var(--ink)}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;gap:.75rem;font-size:.78rem;color:#6b7c88;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#a04d20;font-weight:600}
+.act.ok{background:#e0f0e8;border-color:var(--ok);color:var(--ok)}
+/* editorial split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.prose h2{margin-top:0}
+.prose p{color:var(--ink-2);margin:.7rem 0}
+.prose ul{padding-left:1.1rem;color:var(--ink-2)}
+.prose li{margin:.35rem 0}
+.keyline{
+  border-left:4px solid var(--accent);background:#fff;padding:.85rem 1rem;border-radius:0 12px 12px 0;
+  margin:1.1rem 0;color:var(--ink);font-size:.95rem;box-shadow:var(--shadow);
+}
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .2s,box-shadow .2s}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--bg-2);color:var(--brand);font-weight:800;margin-bottom:.7rem}
+.feature h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:var(--brand-2)}
+.date{font-size:.78rem;color:#7b8b96;white-space:nowrap;font-variant-numeric:tabular-nums}
+.news-item h3{margin:0 0 .2rem;font-size:1rem;color:var(--ink)}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+/* faq */
+.faq{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;padding:.9rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.qa button .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .25s}
+.qa.open button .sign{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.qa .ans p{margin:0 1.1rem 1rem}
+.qa.open .ans{max-height:340px}
+/* engagement panel */
+.panel{
+  background:linear-gradient(150deg,#16324f,#26536f);color:#fff;border-radius:18px;padding:clamp(1.4rem,3vw,2.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:0 18px 44px rgba(18,32,43,.24);
+}
+.panel h2{margin:0 0 .6rem;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.panel p{margin:0 0 1rem;color:#d7e6f0;font-size:.95rem}
+.panel-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.panel-actions .btn-ghost{border-color:rgba(255,255,255,.55)}
+.panel-media img{border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+/* footer */
+footer{background:#101f2a;color:#bfd0da;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem;letter-spacing:.5px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:.35rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa5b3;font-size:.82rem}
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12202b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(11,22,30,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.4rem 1.5rem;width:min(520px,100%);box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-box p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+.modal-box .btn-primary{border:none}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(18,32,43,.3);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+.empty{display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1.4rem;text-align:center;color:var(--ink-2)}
+.empty.show{display:block}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;gap:.15rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-box{margin:0;width:100%;display:none}
+  .nav.open .search-box{display:flex}
+  .search-box input{width:100%}
+  .site-header .bar{position:relative}
+  .stats{grid-template-columns:repeat(3,1fr);max-width:none}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .date{order:-1}
+  .foot-grid{grid-template-columns:1fr}
+  footer{padding-top:1.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="天麻传媒影业首页">
+      <span class="logo-mark" aria-hidden="true">天麻</span>
+      <span>天麻传媒影业</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">放映片库</a>
+      <a href="#about">影业简介</a>
+      <a href="#quality">观看体验</a>
+      <a href="#news">影讯动态</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索影片或类型" aria-label="搜索影片或类型">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">在线观看 · 高清播放</span>
+        <h1 id="hero-title">天麻传媒影业视频在线观看专区</h1>
+        <p class="lead">天麻传媒影业视频在线观看专区把自制的剧情长片、纪实影像与城市短片集中呈现，围绕天麻影视在线看片需求，提供清晰的播放指引、影片简介与放映日历，让你在电脑、平板与手机上都能顺畅找到想看的作品。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入放映片库</a>
+          <a class="btn btn-ghost" href="#about">了解天麻影业</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>168</b><span>在线可看影片</span></div>
+          <div class="stat"><b>42</b><span>自制题材系列</span></div>
+          <div class="stat"><b>9</b><span>城市放映站点</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="天麻传媒影业放映厅内景，宽银幕正在播放新片预告" loading="eager" width="1200" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <h2 class="section-title" id="library-title">放映片库：天麻传媒影业视频在线观看精选</h2>
+      <p class="section-sub">按类型与年份筛选你想看的作品，点击卡片上的收藏与点赞即可记录观看偏好；片库中的每一部影片都标注了画质等级与推荐时长，方便安排天麻影视在线看片时间。</p>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="影片类型筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="剧情">剧情长片</button>
+        <button class="tag" data-filter="纪录">纪实影像</button>
+        <button class="tag" data-filter="城市">城市短片</button>
+        <button class="tag" data-filter="人文">人文专题</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="剧情" data-title="长街灯塔 剧情长片 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业剧情长片《长街灯塔》中夜晚街灯下的旧城区街景" loading="lazy" width="800" height="450">
+            <span class="badge">4K 修复</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯塔</h3>
+            <p>以老城区拆迁前的最后一个月为背景，讲述三代人的记忆交接，是天麻传媒影业视频在线观看点播率最高的剧情长片之一。</p>
+            <div class="meta"><span>剧情长片</span><span>118 分钟</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="1286">♡ <span>1286</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="潮汐线上的工坊 纪实影像 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业纪实影像《潮汐线上的工坊》拍摄的手作工坊工作台特写" loading="lazy" width="800" height="450">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐线上的工坊</h3>
+            <p>三年跟拍沿海手作人，把潮水涨落与匠人节奏并置，记录传统工艺在当代城市中的新生存方式。</p>
+            <div class="meta"><span>纪实影像</span><span>86 分钟</span><span>2024</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="934">♡ <span>934</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="十一点的地铁 城市短片 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业城市短片《十一点的地铁》中夜间地铁站台与列车的画面" loading="lazy" width="800" height="450">
+            <span class="badge">新片上线</span>
+          </div>
+          <div class="card-body">
+            <h3>十一点的地铁</h3>
+            <p>七位夜归人的短篇群像，镜头贴着末班车厢的玻璃前行，适合在通勤间隙完成一次完整的天麻传媒影业视频在线观看。</p>
+            <div class="meta"><span>城市短片</span><span>32 分钟</span><span>2026</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="1572">♡ <span>1572</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人文" data-title="街角书页 人文专题 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业人文专题《街角书页》里翻开的旧书与阅读灯光" loading="lazy" width="800" height="450">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>街角书页</h3>
+            <p>走访十二家独立书店，用书页翻动的声音串起城市里的阅读情怀，是人文专题中口碑最好的一部。</p>
+            <div class="meta"><span>人文专题</span><span>54 分钟</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="786">♡ <span>786</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="雾港来信 剧情长片 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业剧情长片《雾港来信》中雾中港口与船只的远景" loading="lazy" width="800" height="450">
+            <span class="badge">4K 修复</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到三十年的信重新打开旧港口的家族往事，节奏克制、影像质感突出。</p>
+            <div class="meta"><span>剧情长片</span><span>104 分钟</span><span>2024</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="1108">♡ <span>1108</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="镜头之外 纪实影像 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业纪实影像《镜头之外》里摄影机与拍摄现场的器材细节" loading="lazy" width="800" height="450">
+            <span class="badge">导演剪辑</span>
+          </div>
+          <div class="card-body">
+            <h3>镜头之外</h3>
+            <p>把摄制组留在画面外的努力搬进正片，从布光到收声完整记录一次外景拍摄的全过程。</p>
+            <div class="meta"><span>纪实影像</span><span>71 分钟</span><span>2025</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="663">♡ <span>663</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="天台雨季 城市短片 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业城市短片《天台雨季》中雨后的城市天台与远处天际线" loading="lazy" width="800" height="450">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>天台雨季</h3>
+            <p>三个年轻人在雨季的天台上排练一场话剧，天光变化成为影片天然的剪辑点。</p>
+            <div class="meta"><span>城市短片</span><span>28 分钟</span><span>2026</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="1055">♡ <span>1055</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人文" data-title="山谷回声 人文专题 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=70" alt="天麻传媒影业人文专题《山谷回声》中薄雾缭绕的山谷与田埂" loading="lazy" width="800" height="450">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷回声</h3>
+            <p>记录乡间学校的一次合唱排练，童声与山风一起构成整部影片的声音底色。</p>
+            <div class="meta"><span>人文专题</span><span>49 分钟</span><span>2024</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-base="712">♡ <span>712</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+              <button class="act copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的影片，试试更换关键词，例如“纪实”“城市”或片名中的字。</p>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=70" alt="天麻传媒影业创作团队在摄影棚讨论分镜脚本的工作场景" loading="lazy" width="1000" height="750">
+      </figure>
+      <div class="prose">
+        <h2 class="section-title" id="about-title">天麻影业：把镜头对准真实的生活</h2>
+        <p>天麻传媒影业是一家以内容创作为核心的影视制作机构，长期专注城市生活题材。我们相信一部好的作品应当有具体的街道、具体的人与具体的时间，因此团队更愿意花时间走进现场，而不是依赖现成的想象。从剧本围读到实景拍摄，从粗剪到调色，每一个环节都保持统一的影像语言。</p>
+        <p>为了让观众更便捷地完成天麻传媒影业视频在线观看，我们把自制作品按题材整理成清晰的片库，并为每部影片补充创作手记、拍摄花絮与主创访谈。天麻影视在线看片不只是一次播放行为，更是一段可以被反复回看的城市记忆。</p>
+        <div class="keyline">目前片库已收录超过 168 部在线可见作品，涵盖剧情长片、纪实影像、城市短片与人文专题四大类，画质从 1080P 到 4K 修复不等，全部标注了推荐观看场景。</div>
+        <ul>
+          <li><strong>创作理念：</strong>以真实为起点，以细节完成表达，拒绝套用流行模板。</li>
+          <li><strong>拍摄方式：</strong>小体量班组长周期跟拍，尽量使用自然光与现场声。</li>
+          <li><strong>呈现标准：</strong>成片统一经过母版校对，在线播放保持清晰的色彩层次。</li>
+          <li><strong>放映计划：</strong>每季度安排一次城市主题放映，与观众面对面交流。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <h2 class="section-title" id="quality-title">观看体验：为在线播放做的四件事</h2>
+      <p class="section-sub">我们把在线观看流程拆解成清晰度、加载、字幕与设备适配四个维度，逐项优化，让天麻传媒影业视频在线观看的过程更省心。</p>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>分级清晰度</h3>
+          <p>依据当前网络自动匹配清晰度，从流畅到超清逐级切换，弱网环境下也不会频繁卡顿，画面细节依然保留。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>快速起播</h3>
+          <p>片库页面优先展示海报与简介，点击后再加载播放资源，减少首屏等待，让查找影片的动作更加轻盈。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>中文字幕校对</h3>
+          <p>纪录片与访谈类作品均配备人工校对字幕，专有名词统一译法，方便观众在安静环境下专注画面本身。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>多端自适应</h3>
+          <p>手机、平板与桌面浏览器共享同一套片库结构，页面宽度随屏幕变化，横屏观影同样保持合理的排版比例。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.2rem">
+        <div class="prose">
+          <h2>从片目标签到正式播放</h2>
+          <p>天麻传媒影业视频在线观看的入口并不复杂：先在片库中按类型筛选，再通过搜索框输入片名关键词，页面会即时给出匹配结果；确认之后点击卡片即可进入影片详情。我们同时保留了点赞与收藏这两个轻量动作，用它们记录你的观看偏好，下一次进入时更容易找到气质接近的作品。</p>
+          <p>对于纪实类与人文专题，我们建议在镜头结束后停留片刻，查看附带的创作手记，其中会写清拍摄周期、器材选择与现场取舍。这些信息来自制作团队的原始记录，能帮助观众理解画面背后的判断。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=1000&q=70" alt="天麻传媒影业后期机房中调色师检查影片色彩的画面" loading="lazy" width="1000" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <h2 class="section-title" id="news-title">影讯动态</h2>
+      <p class="section-sub">天麻传媒影业的最新上线、放映活动与创作者访谈，按时间倒序排列。</p>
+      <div class="news">
+        <article class="news-item">
+          <div class="date">2026-11-28</div>
+          <div>
+            <h3>《十一点的地铁》上线片库，成为本季点击增长最快的城市短片</h3>
+            <p>该片以末班车厢为叙事空间，上线三天累计观看突破 1.5 万次，天麻影视在线看片页面的平均停留时长同步提升。</p>
+          </div>
+          <span class="badge" style="position:static">新片</span>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-11-12</div>
+          <div>
+            <h3>冬季城市主题放映开启报名，四部纪实作品将连映</h3>
+            <p>放映站点覆盖九个城市，观众可在片库页面查看场次信息，现场设有主创问答环节。</p>
+          </div>
+          <span class="badge" style="position:static">活动</span>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-10-30</div>
+          <div>
+            <h3>《长街灯塔》完成 4K 母版修复，画质细节大幅提升</h3>
+            <p>修复团队重新扫描原始胶片并做了色彩校正，夜景暗部层次更完整，适合在大屏设备上观看。</p>
+          </div>
+          <span class="badge" style="position:static">修复</span>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-10-09</div>
+          <div>
+            <h3>导演访谈：关于《潮汐线上的工坊》的三年跟拍</h3>
+            <p>文中谈到如何在不打扰拍摄对象的前提下记录日常，以及声音设计在匠人题材中的特殊作用。</p>
+          </div>
+          <span class="badge" style="position:static">访谈</span>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-09-21</div>
+          <div>
+            <h3>片库新增类型筛选，天麻传媒影业视频在线观看检索更精准</h3>
+            <p>四大题材标签与关键词搜索联动，输入片名中的任意字即可快速定位目标作品。</p>
+          </div>
+          <span class="badge" style="position:static">功能</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="panel-title">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2 id="panel-title">把喜欢的作品放进你的片单</h2>
+          <p>点一点收藏，天麻传媒影业视频在线观看的片目就会留下你的记号；复制链接发给朋友，一起在同一时间看同一部片子。你也可以在片库页面留下反馈，我们会把建议带进下一次选题会。</p>
+          <div class="panel-actions">
+            <a class="btn btn-primary" href="#library">回到片库</a>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+            <button class="btn btn-ghost" type="button" id="favCountBtn">查看我的收藏</button>
+          </div>
+        </div>
+        <figure class="panel-media">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=800&q=70" alt="观众在暗场放映厅专注观看天麻传媒影业影片的侧影" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 class="section-title" id="faq-title">常见问题</h2>
+      <p class="section-sub">关于天麻传媒影业视频在线观看的常见疑问，点击条目即可展开答案。</p>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">天麻传媒影业视频在线观看需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>观看片库中的公开作品无需注册，直接进入影片详情即可开始播放。若希望长期保存收藏与观看记录，可以创建个人片单，方便下次继续查找。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">片库里的清晰度标记分别代表什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>1080P 表示当前标准高清版本，4K 修复表示由原始素材重新扫描并校正色彩后的版本。两种版本内容一致，区别主要在细节层次与色彩还原。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">为什么有的影片标注了“新片上线”？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>该标记用于提示近期进入片库的作品，通常在上线后保留约三十天。标记只表示上新时间，并不代表画质等级。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何获取放映活动的场次信息？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>每季度的放映计划会在影讯动态中公布，页面会列出城市、时段与影片组合，观众按提示报名即可，名额有限时以提交顺序为准。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">天麻影视在线看片支持哪些设备？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>页面采用自适应布局，手机、平板与桌面浏览器均可正常使用。横屏观看时画面比例保持完整，竖屏浏览时片库卡片会自动改为单列排列。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天麻传媒影业</h4>
+        <p style="margin:0;max-width:38ch">专注城市生活题材的影视创作机构，提供天麻传媒影业视频在线观看与影片放映资讯，持续更新自制作品与创作手记。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">放映片库</a></li>
+          <li><a href="#about">影业简介</a></li>
+          <li><a href="#quality">观看体验</a></li>
+          <li><a href="#news">影讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#library">剧情长片</a></li>
+          <li><a href="#library">纪实影像</a></li>
+          <li><a href="#library">城市短片</a></li>
+          <li><a href="#library">人文专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看提示</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#quality">清晰度说明</a></li>
+          <li><a href="#news">放映活动</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天麻传媒影业 · 天麻传媒影业视频在线观看专区</span>
+      <span>页面内容支持移动端自适应浏览</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <button class="btn btn-primary" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天麻传媒影业",
+  "alternateName":"天麻影视",
+  "description":"天麻传媒影业专注城市生活题材影视创作，提供天麻传媒影业视频在线观看与影片放映资讯。",
+  "url":"https://example.com/",
+  "foundingDate":"2014-06",
+  "areaServed":"中国",
+  "knowsAbout":["天麻传媒影业视频在线观看","天麻影视在线看片","剧情长片","纪实影像","城市短片","人文专题"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天麻传媒影业视频在线观看",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* tag filter */
+  var tagRow = document.getElementById('tagRow');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var activeFilter = 'all';
+  function applyFilter(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    document.getElementById('emptyTip').classList.toggle('show', shown === 0);
+  }
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagRow.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  /* search */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(kw === ''){
+      if(window.innerWidth <= 768){
+        mainNav.classList.add('open');
+        navToggle.setAttribute('aria-expanded','true');
+        navToggle.textContent = '✕ 关闭';
+        searchInput.focus();
+      }
+      showToast('请输入片名或题材关键词');
+      return;
+    }
+    applyFilter();
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    showToast('已按“' + kw + '”筛选片库');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* like / fav / copy */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var num = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-base'), 10) || 0;
+      var on = like.classList.toggle('on');
+      num.textContent = on ? (base + 1) : base;
+      like.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+      return;
+    }
+    var fav = e.target.closest('.fav');
+    if(fav){
+      var f = fav.classList.toggle('on');
+      fav.textContent = f ? '★ 已收藏' : '☆ 收藏';
+      showToast(f ? '已加入你的片单' : '已从片单移除');
+      return;
+    }
+    var copy = e.target.closest('.copy');
+    if(copy){
+      var card = copy.closest('.card');
+      var name = card.querySelector('h3').textContent;
+      var link = location.origin + location.pathname + '#library';
+      var done = function(){
+        copy.classList.add('ok');
+        copy.textContent = '✓ 已复制';
+        showToast('《' + name + '》链接已复制');
+        setTimeout(function(){ copy.classList.remove('ok'); copy.textContent = '⧉ 复制链接'; }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* FAQ accordion */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.parentElement;
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* modal + actions */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ modal.classList.remove('show'); } });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var link = location.href;
+    if(navigator.share){
+      navigator.share({title:'天麻传媒影业视频在线观看', url: link}).catch(function(){});
+    } else {
+      openModal('分享本页', '复制当前页面地址发送给朋友，即可一起查看天麻传媒影业视频在线观看片库：' + link);
+    }
+  });
+
+  document.getElementById('favCountBtn').addEventListener('click', function(){
+    var favs = document.querySelectorAll('#cardGrid .fav.on');
+    if(favs.length === 0){
+      openModal('我的收藏', '你还没有收藏任何影片。在片库中点击“收藏”，即可把作品记录到个人片单。');
+      return;
+    }
+    var names = Array.prototype.map.call(favs, function(f){ return '《' + f.closest('.card').querySelector('h3').textContent + '》'; }).join('、');
+    openModal('我的收藏（' + favs.length + ' 部）', '当前已收藏：' + names + '。你可以随时在片库页面取消收藏。');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* nav active on scroll */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = mainNav.querySelectorAll('a[href^="#"]');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, current = '';
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec.id; });
+    if(!current) current = 'top';
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#top' && (window.scrollY < 300)) { a.classList.add('active'); return; }
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
